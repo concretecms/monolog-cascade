@@ -239,8 +239,8 @@ class HandlerLoaderTest extends TestCase
     {
         $options = array();
 
-        $mockProcessor1 = '123';
-        $mockProcessor2 = '456';
+        $mockProcessor1 = 'strtolower';
+        $mockProcessor2 = 'strtoupper';
         $processorsArray = array($mockProcessor1, $mockProcessor2);
 
         // Setup mock and expectations
