@@ -21,6 +21,13 @@ Add `monolog-cascade` as a requirement in your `composer.json` file or run
 $ composer require concretecms/monolog-cascade
 ```
 
+If you used older name `concrete5/monolog-cascade`, remove it to avoid conflicts:
+
+```sh
+$ composer remove concrete5/monolog-cascade
+```
+
+
 Usage
 -----
 
