@@ -18,7 +18,7 @@ Installation
 
 Add `monolog-cascade` as a requirement in your `composer.json` file or run
 ```sh
-$ composer require concrete5/monolog-cascade
+$ composer require concretecms/monolog-cascade
 ```
 
 Usage
