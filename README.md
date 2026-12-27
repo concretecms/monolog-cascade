@@ -16,6 +16,12 @@ This repo has been forked by the concrete core team.
 Installation
 ------------
 
+There's also `concretecms/monolog-cascade` package on packagist, remove it first:
+
+```sh
+$ composer require concretecms/monolog-cascade
+```
+
 Add `monolog-cascade` as a requirement in your `composer.json` file or run
 ```sh
 $ composer require concrete5/monolog-cascade
