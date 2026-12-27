@@ -1,4 +1,4 @@
-Monolog Cascade [![Build Status](https://github.com/concrete5/monolog-cascade/actions/workflows/phpunit.yml/badge.svg)](https://github.com/concrete5/monolog-cascade/actions/workflows/phpunit.yml) [![Coverage Status](https://coveralls.io/repos/concrete5/monolog-cascade/badge.svg?branch=main)](https://coveralls.io/r/concrete5/monolog-cascade?branch=main)
+Monolog Cascade [![Build Status](https://github.com/concretecms/monolog-cascade/actions/workflows/phpunit.yml/badge.svg)](https://github.com/concretecms/monolog-cascade/actions/workflows/phpunit.yml) [![Coverage Status](https://coveralls.io/repos/concretecms/monolog-cascade/badge.svg?branch=main)](https://coveralls.io/r/concretecms/monolog-cascade?branch=main)
 ===============
 
 What is Monolog Cascade?
@@ -18,8 +18,15 @@ Installation
 
 Add `monolog-cascade` as a requirement in your `composer.json` file or run
 ```sh
-$ composer require concrete5/monolog-cascade
+$ composer require concretecms/monolog-cascade
 ```
+
+If you used older name `concrete5/monolog-cascade`, remove it to avoid conflicts:
+
+```sh
+$ composer remove concrete5/monolog-cascade
+```
+
 
 Usage
 -----
